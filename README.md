@@ -36,7 +36,7 @@ o	Automated anomaly identification
 5.	Monitoring & Governance 
 o	Azure DevOps integration for deployment and workflow management 
 o	Data quality tracking and audit visibility 
-________________________________________
+
 Key Features
 IT Monitoring Reports
 1. Exchange Rate Validation
@@ -59,7 +59,7 @@ IT Monitoring Reports
 6. Vendor Assignment Validation
 •	Detected vendors not linked to purchase orders 
 •	Improved procurement data integrity 
-________________________________________
+
 Power BI Dashboard Features
 •	Real-time exception monitoring 
 •	Interactive operational dashboards 
@@ -67,7 +67,7 @@ Power BI Dashboard Features
 •	KPI indicators for anomaly tracking 
 •	Data refresh monitoring 
 •	Business-friendly visualization layer 
-________________________________________
+
 Business Impact
 •	Improved enterprise data quality monitoring 
 •	Reduced manual auditing effort 
@@ -75,33 +75,9 @@ Business Impact
 •	Faster issue identification and resolution 
 •	Enhanced data governance and compliance 
 •	Improved reporting reliability across subsidiaries 
-________________________________________
-Sample Exception Workflow
-Source Systems
-      ↓
-Microsoft Fabric Pipelines
-      ↓
-OneLake Storage
-      ↓
-Data Validation & ETL Rules
-      ↓
-Exception Detection
-      ↓
-Power BI Dashboards & Reports
-      ↓
-Business & IT Resolution
- 
-Repository Structure
-Automated-Exception-Reporting-System/
-│
-├── datasets/
-├── pipelines/
-├── powerbi-dashboard/
-├── sql-scripts/
-├── documentation/
-├── screenshots/
-└── README.md
- 
+
+
+
 Future Enhancements
 •	AI-driven anomaly prediction 
 •	Automated email alert notifications 
